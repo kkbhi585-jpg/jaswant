@@ -1,0 +1,5 @@
+{
+  "name": "AI Website Text Extractor",
+  "description": "A premium tool to extract the main text content from any website URL using the Gemini API. Simply enter a URL to get clean, readable text.",
+  "requestFramePermissions": []
+}
